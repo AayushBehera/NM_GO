@@ -1,0 +1,59 @@
+{
+  "name": "arrowera-trade",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Enterprise-Grade AI Trading Intelligence Platform",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:web\" \"npm run dev:backend\"",
+    "dev:web": "cd apps/web && npm run dev",
+    "dev:backend": "cd backend && uvicorn api.main:app --reload --host 0.0.0.0 --port 8000",
+    "build": "npm run build:web && npm run build:backend",
+    "build:web": "cd apps/web && npm run build",
+    "build:backend": "cd backend && python -m compileall .",
+    "start": "npm run start:web & npm run start:backend",
+    "start:web": "cd apps/web && npm run start",
+    "start:backend": "cd backend && uvicorn api.main:app --host 0.0.0.0 --port 8000",
+    "test": "npm run test:web && npm run test:backend",
+    "test:web": "cd apps/web && npm run test",
+    "test:backend": "cd backend && pytest",
+    "lint": "npm run lint:web && npm run lint:backend",
+    "lint:web": "cd apps/web && npm run lint",
+    "lint:backend": "cd backend && ruff check .",
+    "format": "npm run format:web && npm run format:backend",
+    "format:web": "cd apps/web && npm run format",
+    "format:backend": "cd backend && ruff format .",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "db:migrate": "cd backend && python -m db.migrate",
+    "db:seed": "cd backend && python -m db.seed"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/arrowera-trade.git"
+  },
+  "keywords": [
+    "ai",
+    "trading",
+    "quantitative",
+    "finance",
+    "agents",
+    "llm",
+    "fintech"
+  ],
+  "author": "ArrowEra Team",
+  "license": "MIT"
+}

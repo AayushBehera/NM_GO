@@ -1,0 +1,188 @@
+# Backend Requirements
+
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Async Database
+asyncpg==0.29.0
+sqlalchemy[asyncio]==2.0.25
+alembic==1.13.1
+
+# Time Series Database
+timescale-db==2.14.0
+
+# Cache & Message Broker
+redis==5.0.1
+
+# Task Queue
+celery==5.3.6
+flower==2.0.1
+
+# Event Streaming
+kafka-python==2.0.2
+# or
+nats-py==2.5.0
+
+# Pydantic for validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# AI/LLM
+langchain==0.1.0
+langgraph==0.0.28
+openai==1.10.0
+anthropic==0.8.1
+# For local models
+ollama==0.1.6
+
+# Vector Database
+pinecone-client==3.0.0
+# or
+weaviate-client==4.4.0
+# or use pgvector
+pgvector==0.2.4
+
+# Quantitative Finance
+pandas==2.1.4
+polars==0.20.3
+numpy==1.26.3
+scipy==1.12.0
+statsmodels==0.14.1
+
+# Machine Learning
+scikit-learn==1.4.0
+torch==2.1.2
+# Optional: for GPU support
+# torch-cuda==2.1.2
+
+# Backtesting
+vectorbt==0.26.0
+backtrader==1.9.78.123
+pyfolio-reloaded==0.9.3
+
+# Portfolio Optimization
+cvxpy==1.4.2
+ecos==2.0.12
+
+# Technical Analysis
+ta-lib==0.4.28
+pandas-ta==0.3.14b
+
+# Data Processing
+pyarrow==15.0.0
+fastparquet==2024.2.0
+
+# API Clients
+httpx==0.26.0
+aiohttp==3.9.1
+websockets==12.0
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Security
+cryptography==42.0.0
+pyjwt==2.8.0
+
+# Logging & Monitoring
+structlog==24.1.0
+opentelemetry-api==1.22.0
+opentelemetry-sdk==1.22.0
+opentelemetry-instrumentation-fastapi==0.43b0
+prometheus-client==0.19.0
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+httpx==0.26.0
+
+# Code Quality
+ruff==0.1.14
+mypy==1.8.0
+black==24.1.0
+isort==5.13.2
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+orjson==3.9.12
+tenacity==8.2.3
+retrying==1.3.4
+
+# Date/Time
+python-dateutil==2.8.2
+pytz==2024.1
+
+# Compression
+gzip-fast==1.0.0
+lz4==4.3.3
+
+# Geospatial (optional)
+geopandas==0.14.3
+
+# Financial Data Sources
+yfinance==0.2.36
+alpha-vantage==2.3.1
+# polygon-api-client==1.13.0
+# alpaca-trade-api==3.0.2
+
+# News & Sentiment
+newspaper3k==0.2.8
+nltk==3.8.1
+textblob==0.17.1
+
+# PDF/Document Processing
+pypdf==4.0.1
+pdfplumber==0.10.3
+
+# Excel Support
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# Email
+aiosmtplib==3.0.1
+
+# Web Scraping
+beautifulsoup4==4.12.3
+lxml==5.1.0
+selenium==4.17.2
+
+# Rate Limiting
+slowapi==0.1.9
+
+# CORS
+fastapi-cors==0.0.6
+
+# GraphQL (optional)
+strawberry-graphql==0.219.0
+
+# gRPC
+grpcio==1.60.1
+grpcio-tools==1.60.1
+
+# Compression Middleware
+fastapi-compress==1.0.0
+
+# Health Checks
+fastapi-health==0.4.0
+
+# Versioning
+fastapi-versioning==0.10.0
+
+# Request ID
+fastapi-request-id==0.1.0
+
+# Profiling
+py-spy==0.3.14
+
+# Memory Profiling
+memory-profiler==0.61.0
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.3
